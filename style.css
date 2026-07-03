@@ -620,9 +620,8 @@ canvas{
         z-index: 1000;
     }
 
-    .cat-container img{
-        width: 100%;
-        height: auto;
+    .cat{
+        width: 450px;
     }
 
     #cake-container{
